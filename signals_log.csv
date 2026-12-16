@@ -2479,3 +2479,8 @@ COROMANDEL.NS,2085.4,2003.03,2250.14,5,82.37,411.86,10427.0,2.0,66.3,4.68,2.82,T
 LTFOODS.NS,423.9,408.55,454.6,29,15.35,445.1,12293.1,2.0,57.9,5.06,0.9,True,32.8,2026-12-15 12:52:16,420.1,414.09,Consumer Defensive,False,15022.6,
 PPLPHARMA.NS,270.22,257.34,295.97,38,12.88,489.26,10268.36,2.0,74.1,2.47,1.62,True,29.03,2026-12-15 12:52:18,265.9,250.05,Healthcare,False,4754.24,
 POONAWALLA.NS,529.15,506.08,575.3,8,23.07,184.56,4233.2,2.0,65.1,2.6,1.96,True,27.2,2026-12-15 12:52:18,519.0,502.73,Financial Services,False,521.04,
+BELRISE.NS,244.13,234.62,263.15,51,9.51,485.01,12450.63,2.0,62.4,16.16,0.39,True,93.57,2026-12-16 10:09:36,243.17,237.05,Consumer Cyclical,False,37549.37,
+GLENMARK.NS,3116.3,2964.71,3419.47,3,151.59,454.76,9348.9,2.0,71.6,2.73,0.43,True,35.23,2026-12-16 10:09:41,3103.0,2893.48,Healthcare,False,28200.47,
+LT.NS,4310.0,4211.31,4507.38,2,98.69,197.38,8620.0,2.0,68.6,3.57,0.94,True,29.26,2026-12-16 10:09:49,4270.0,4150.08,Industrials,False,19580.47,
+THELEELA.NS,765.1,728.71,837.87,13,36.39,473.01,9946.3,2.0,74.2,2.06,0.67,True,28.95,2026-12-16 10:09:49,760.0,707.87,Consumer Cyclical,False,9634.17,⚠️ Sector Warning: You already have a signal in Consumer Cyclical today — taking this one too means doubling up on the same sector's risk.
+MAXHEALTH.NS,1118.3,1071.93,1211.04,8,46.37,370.96,8946.4,2.0,67.3,2.02,1.39,True,25.74,2026-12-16 10:09:50,1103.0,1057.47,Healthcare,False,687.77,⚠️ Sector Warning: You already have a signal in Healthcare today — taking this one too means doubling up on the same sector's risk.
